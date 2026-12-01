@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>mittPassword Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font: 16px/1.65 system-ui, sans-serif;
+      color: #17243b;
+      background: #f7f9fd;
+    }
+    body { margin: 0; }
+    main { max-width: 46rem; margin: auto; padding: 3rem 1.5rem 4rem; }
+    h1 { margin: 0; font-size: clamp(2rem, 5vw, 2.75rem); line-height: 1.2; }
+    h2 { margin: 1.75rem 0 .45rem; font-size: 1.23rem; line-height: 1.4; }
+    p { margin: .55rem 0; }
+    .date { color: #4a5870; margin-bottom: 1.5rem; }
+    a { color: #144ca7; text-underline-offset: .15em; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>mittPassword Privacy Policy</h1>
+    <p class="date">Last updated December 1, 2026</p>
+    <p>This policy covers the mittPassword Chrome extension and its optional vault sync service. You can use the extension with a local vault or connect it to your mittPassword account.</p>
+
+    <h2>Vault data</h2>
+    <p>MittPassword stores the items you add or import, including website addresses, usernames, passwords, authenticator setup keys, secure notes, and credit card details. It encrypts the vault on your device with AES-GCM. Your vault passphrase is used on your device to unlock the vault.</p>
+    <p>Imports are processed on your device. If you export an encrypted backup, you choose where to save the file. The extension stores its settings locally and keeps temporary unlock and account session information in Chrome session storage.</p>
+
+    <h2>Autofill and QR scanning</h2>
+    <p>Autofill uses the current website address to look up matching logins and inspects the page’s sign-in fields on your device. When you select an item to fill, mittPassword inserts the selected details into the matching page. Inline suggestions use the website permissions you choose to grant. The QR scanner processes the image or screen area you choose on your device to read an authenticator setup code.</p>
+
+    <h2>Account sign-in and optional sync</h2>
+    <p>When you sign in, Firebase Authentication processes your account email and account password and provides a session token. The sync service uses that token to identify your account. When you connect, publish, or pull, Google Cloud Run transfers the encrypted vault over HTTPS. Cloud Firestore stores the last published encrypted vault and the metadata needed to track its revision. Vault decryption happens on your devices.</p>
+    <p>Google Cloud can record request metadata such as your IP address, request time, and response status for service operation and troubleshooting. Google provides authentication, hosting, storage, and logging for the sync service. <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a></p>
+
+    <h2>Retention and your choices</h2>
+    <p>You can view, edit, or delete items on your device and export an encrypted copy of your vault. If you sync, publish your changes to update the cloud copy, then pull the new version on your other devices. The service keeps the last published snapshot until you replace it or it is deleted. Google Cloud manages request logs under the project's logging settings.</p>
+    <p>To request access to or deletion of your sync account or cloud data, use the developer contact on the <a href="https://chromewebstore.google.com/detail/mittpassword/mkkmdkdppnoidpcmkkfcccgeplmjkcjh">mittPassword Chrome Web Store listing</a>. Include the email associated with your account and keep your passwords, vault passphrase, and authenticator keys private.</p>
+
+    <h2>Chrome Web Store Limited Use</h2>
+    <p>MittPassword uses data to provide, secure, and troubleshoot password management, autofill, and optional sync. MittPassword’s use and transfer of information received from Google APIs complies with the <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data">Chrome Web Store User Data Policy</a>, including its Limited Use requirements.</p>
+
+    <h2>Privacy policy hosting</h2>
+    <p>This page contains no forms or tracking scripts. When hosted on GitHub Pages, GitHub logs visitor IP addresses for security. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages data collection</a></p>
+  </main>
+</body>
+</html>
